@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support &amp; FAQ — DuoCue</title>
+  <meta name="description" content="DuoCue Support & FAQ: iPhone Duo outer-screen requirements, single-screen iPhone fallback, AirPods/Volume shutter, 4-Cut Visual Pose-Roulette, Startup Lens Smudge Guard, Family Sharing, and contact.">
+  <meta name="theme-color" content="#0B0B0E">
+  <link rel="canonical" href="https://uhyrdtrdtfg-creator.github.io/duocue-site/support.html">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='8' fill='%2314141A' stroke='%23FFCC00' stroke-width='2'/%3E%3Crect x='6' y='7' width='8' height='18' rx='2.5' fill='none' stroke='%23F5F5F7' stroke-width='1.8'/%3E%3Crect x='18' y='7' width='8' height='18' rx='2.5' fill='%23FFCC00'/%3E%3Ccircle cx='22' cy='12' r='1.6' fill='%230B0B0E'/%3E%3C/svg%3E">
+  <meta property="og:title" content="Support & FAQ — DuoCue">
+  <meta property="og:description" content="Answers on iPhone Duo outer-screen display, single-screen iPhone support, 4-Cut Photo Booth, Eyes-on-Lens Watch, and restoring DuoCue Pro.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://uhyrdtrdtfg-creator.github.io/duocue-site/support.html">
+  <meta name="twitter:card" content="summary">
+  <style>
+    :root {
+      --bg: #0B0B0E;
+      --surface: #14141A;
+      --surface-2: #1C1C24;
+      --border: rgba(255, 255, 255, 0.10);
+      --border-gold: rgba(255, 204, 0, 0.34);
+      --gold: #FFCC00;
+      --gold-soft: rgba(255, 204, 0, 0.14);
+      --text: #F5F5F7;
+      --muted: #A1A1AA;
+      --radius: 16px;
+      --max-w: 880px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--gold);
+      color: #0B0B0E;
+      font-weight: 700;
+      padding: 10px 16px;
+      z-index: 100;
+    }
+    .skip-link:focus { left: 16px; top: 16px; }
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(11, 11, 14, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 68px;
+      padding: 10px 0;
+      gap: 12px 16px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+    .brand:hover { text-decoration: none; }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 20px;
+      font-size: 0.94rem;
+      font-weight: 500;
+    }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--gold); text-decoration: none; }
+    main { padding: 48px 0 64px; }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      border: 1px solid var(--border-gold);
+      color: var(--gold);
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.9rem, 4vw, 2.7rem);
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+    }
+    .lead { color: var(--muted); margin: 0 0 32px; font-size: 1.04rem; }
+    h2 {
+      margin: 34px 0 14px;
+      font-size: 1.28rem;
+      letter-spacing: -0.015em;
+      color: var(--gold);
+    }
+    .faq-list { display: grid; gap: 12px; }
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+    }
+    details[open] { border-color: var(--border-gold); }
+    summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 1.02rem;
+      color: var(--text);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: "+";
+      color: var(--gold);
+      font-size: 1.25rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+    details[open] summary::after { content: "−"; }
+    details p, details ul {
+      margin: 12px 0 0;
+      color: #D4D4D8;
+      font-size: 0.95rem;
+    }
+    details ul { padding-left: 20px; }
+    details li { margin-bottom: 6px; }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+      color: var(--gold);
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+    .contact-card h3 { margin: 0 0 8px; font-size: 1.08rem; }
+    .contact-card p { margin: 0 0 14px; color: var(--muted); font-size: 0.94rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+    .btn-primary { background: var(--gold); color: #0B0B0E; }
+    .btn-secondary { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+    .btn:hover { text-decoration: none; opacity: 0.92; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0 44px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    @media (max-width: 600px) {
+      .container { padding: 0 16px; }
+      .nav-links { gap: 8px 12px; font-size: 0.86rem; }
+      main { padding: 32px 0 48px; }
+      details { padding: 14px 16px; }
+      summary { font-size: 0.96rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="./index.html" aria-label="DuoCue Home">
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="30" height="30" rx="8" fill="#14141A" stroke="#FFCC00" stroke-width="2"/>
+          <rect x="6" y="7" width="8" height="18" rx="2.5" stroke="#F5F5F7" stroke-width="1.8"/>
+          <rect x="18" y="7" width="8" height="18" rx="2.5" fill="#FFCC00"/>
+          <circle cx="22" cy="12" r="1.6" fill="#0B0B0E"/>
+        </svg>
+        <span>DuoCue</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./index.html">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./support.html" aria-current="page">Support &amp; FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <span class="badge">DuoCue v1.4.0 Help Center</span>
+    <h1>Support &amp; Frequently Asked Questions</h1>
+    <p class="lead">
+      Quick answers on iPhone Duo outer-screen conditions, standard single-screen iPhones,
+      AirPods &amp; Volume shutters, 4-Cut Photo Booth, Startup Lens Smudge Guard, Eyes-on-Lens Watch, and App Store purchases.
+    </p>
+
+    <h2>iPhone Duo &amp; Outer-Screen Display</h2>
+    <div class="faq-list">
+      <details open>
+        <summary>When does the iPhone Duo outer screen activate?</summary>
+        <p>DuoCue uses iOS's built-in dual-screen camera display support. Per iOS system rules, the outer display turns on automatically when all four conditions are met:</p>
+        <ul>
+          <li>You are using an <strong>iPhone Duo</strong> running <strong>iOS 27.1 or later</strong>.</li>
+          <li>The device is <strong>unfolded</strong>.</li>
+          <li>DuoCue is <strong>full-screen in the foreground</strong> (not in Split View or Slide Over).</li>
+          <li>The camera session is active (Camera permission granted).</li>
+        </ul>
+        <p>The outer screen is intentionally touch-locked so subjects never accidentally bump a button while posing.</p>
+      </details>
+
+      <details>
+        <summary>Why did the outer screen dim or cancel my countdown when I folded the phone?</summary>
+        <p>
+          To protect battery life and prevent screen burn-in, DuoCue gently dims the outer screen after 60 seconds of inactivity
+          (inactivity dimming pauses automatically during active Surprise Reveal recording). If you fold the phone, switch apps,
+          or receive a phone call:
+        </p>
+        <ul>
+          <li><strong>Standard Countdown:</strong> Cancels safely without snapping an unintended photo.</li>
+          <li><strong>Surprise Reveal (before reveal):</strong> Cancels without flashing the secret text and discards the decoy clip so your secret stays safe.</li>
+          <li><strong>Surprise Reveal (after reveal):</strong> Stops cleanly and saves your recorded reaction video immediately.</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary>Why do directional cues say "Step to YOUR right" when I tap "Move left in frame"?</summary>
+        <p>
+          Because you and your subject face each other! Built-in directional One-Line Cues automatically mirror left and right
+          so your subject moves the exact way you need in your viewfinder without any mental gymnastics. Custom typed cues are
+          displayed verbatim (with a helpful one-time reminder if you include words like "left" or "right").
+        </p>
+      </details>
+    </div>
+
+    <h2>Standard Single-Screen iPhone Support</h2>
+    <div class="faq-list">
+      <details>
+        <summary>Can I use DuoCue on a regular single-screen iPhone?</summary>
+        <p>Yes! On standard iPhones without a second display, DuoCue delivers a complete shooting experience:</p>
+        <ul>
+          <li><strong>Spoken Prompts &amp; Countdowns:</strong> One-Line Cues and 3s/5s/10s Countdowns speak aloud so subjects hear clear directions.</li>
+          <li><strong>Simulated Outer-Screen Preview:</strong> Tap the outer-screen preview corner pill to inspect or rehearse any outer-screen mode, pose, animation, or Surprise Reveal card in a clean simulated sheet.</li>
+          <li><strong>Front-Camera Teleprompter:</strong> Scroll scripts directly beside the front camera lens.</li>
+          <li><strong>4-Cut Photo Booth &amp; On-Device Smart Assist:</strong> Full access to 7 4-Cut decks (including Visual Pose-Roulette and Wedding &amp; Party (incl. NYE 2027 prompts)), Pro Retro Amber date stamps, Startup Lens Smudge Guard, 3-Frame Burst Compare, and Eyes-on-Lens Watch.</li>
+        </ul>
+      </details>
+    </div>
+
+    <h2>Controls, AirPods, Vision &amp; 4-Cut Photo Booth</h2>
+    <div class="faq-list">
+      <details>
+        <summary>Can I trigger the shutter with Volume buttons or AirPods?</summary>
+        <p>
+          Yes! DuoCue supports hardware <strong>Volume Up / Volume Down</strong> shutter triggers as well as
+          <strong>AirPods stem press</strong> remote capture (supported AirPods models on iOS 26.4+ / 27.1+), making hands-free
+          tripod portraits, 4-Cut Photo Booth runs, and Surprise Reveals effortless.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do Anti-Blink 3-Shot Burst and Eyes-on-Lens Watch work — and is face data saved?</summary>
+        <p>
+          DuoCue Pro runs on-device eye and gaze detection locally in real time to check whether subjects' eyes are open
+          and oriented toward the lenses, and highlights the sharpest open-eye shot in 3-Frame Burst Compare. All analysis
+          happens purely in volatile device memory — zero face data or biometric templates are ever saved or transmitted.
+        </p>
+      </details>
+
+      <details>
+        <summary>Why is my imported photo or animated GIF capped smoothly?</summary>
+        <p>
+          To keep the camera viewfinder responsive and prevent iOS memory pressure on large animated GIFs, DuoCue automatically
+          downsamples oversized imports while preserving full animation timing (up to 60 frames) and generates a crisp 120px
+          local thumbnail for instant switching in your 5-item Recents tray.
+        </p>
+      </details>
+    </div>
+
+    <h2>Purchases, Family Sharing &amp; Restoring Pro</h2>
+    <div class="faq-list">
+      <details>
+        <summary>Is DuoCue Pro a subscription or a one-time purchase?</summary>
+        <p>
+          DuoCue Pro is a <strong>$9.99 USD one-time purchase</strong> (non-consumable via the Apple App Store; localized pricing applies outside the US).
+          There are zero subscriptions and zero recurring fees.
+        </p>
+      </details>
+
+      <details>
+        <summary>Does DuoCue Pro support Apple Family Sharing?</summary>
+        <p>
+          Yes! Family Sharing is enabled on DuoCue Pro. Once purchased, eligible members of your Apple Family Sharing group
+          can unlock Pro on their own iPhones at no extra cost by tapping <strong>Restore Purchases</strong>.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I restore my Pro unlock on a new iPhone or after reinstalling?</summary>
+        <p>
+          Sign in with the same Apple Account used for the original purchase (or a linked Family Sharing account), open
+          <strong>DuoCue &rarr; Settings &rarr; Pro Unlock</strong> (or the Pro paywall), and tap <strong>Restore Purchases</strong>.
+          For billing questions or refund requests, visit Apple's portal at
+          <a href="https://reportaproblem.apple.com" rel="noopener noreferrer">reportaproblem.apple.com</a>.
+        </p>
+      </details>
+    </div>
+
+    <h2>Need More Help?</h2>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Direct Email Support</h3>
+        <p>Questions about iPhone Duo compatibility, purchases, or feedback? Reach us directly by email.</p>
+        <a class="btn btn-primary" href="mailto:support@duocue.app?subject=DuoCue%20Support">Email support@duocue.app</a>
+      </div>
+      <div class="contact-card">
+        <h3>Bug Reports &amp; Feature Requests</h3>
+        <p>Prefer tracking an issue or suggesting a new Pose Guide, 4-Cut deck, or Interview pack?</p>
+        <a class="btn btn-secondary" href="https://github.com/uhyrdtrdtfg-creator/duocue-site/issues" rel="noopener noreferrer">Open GitHub Feedback</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div>© 2026 DuoCue · 100% On-Device Privacy</div>
+      <div class="footer-links">
+        <a href="./index.html">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="mailto:support@duocue.app">support@duocue.app</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -224,15 +224,15 @@
   <main id="main" class="container">
     <span class="badge">App Store Privacy Label: Data Not Collected</span>
     <h1>DuoCue Privacy Policy</h1>
-    <p class="meta">Effective Date: <strong>December 27, 2026</strong> · Applies to DuoCue for iOS (<code>com.xiaobo.duocue</code>)</p>
+    <p class="meta">Effective Date: <strong>December 29, 2026</strong> · Applies to DuoCue v1.5.7 for iOS (<code>com.xiaobo.duocue</code>)</p>
 
     <div class="summary-card">
       <h2>Plain-English Summary</h2>
       <p style="margin-bottom:0;">
         <strong>DuoCue collects zero personal data.</strong> Everything you create — photos, videos, 4-Cut Photo Booth strips,
-        Reaction Replay exports, custom cues, surprise messages, imported photos/GIFs, teleprompter scripts, interview prompts,
-        and on-device Vision eye/blink checks — stays <strong>100% on your iPhone</strong>. DuoCue has no accounts, no cloud servers,
-        no advertising SDKs, no third-party analytics, and no tracking.
+        Reaction Replay exports, Outer Sketchpad drawings, pinned photos, custom cues, surprise messages, imported photos/GIFs,
+        teleprompter scripts, interview prompts, language preferences, and on-device Vision eye/blink checks — stays
+        <strong>100% on your iPhone</strong>. DuoCue has no accounts, no cloud servers, no advertising SDKs, no third-party analytics, and no tracking.
       </p>
     </div>
 
@@ -293,7 +293,7 @@
       To help you view your own shooting habits in Settings, DuoCue maintains strictly numeric local counters on your device
       (such as total sessions, captures, mode switch counts, Reaction Replay exports, and 4-Cut strip exports).
       These counters contain <strong>only integers</strong> — never photos, never text you typed, and never device or user identifiers.
-      They are never transmitted off your device and can be reset to zero at any time in <strong>Settings &rarr; Reset Local Counts</strong>.
+      They are never transmitted off your device and can be reset to zero at any time in <strong>Settings &rarr; On-Device Activity &rarr; Reset Local Counts</strong>.
     </p>
 
     <h2>4. Apple Privacy Manifest &amp; Required Reason APIs</h2>
@@ -303,8 +303,8 @@
       <code>NSPrivacyCollectedDataTypes = []</code>, with the following Required Reason APIs:
     </p>
     <ul>
-      <li><code>NSPrivacyAccessedAPICategoryUserDefaults</code> — Reason <strong><code>CA92.1</code></strong>: Reading and writing local-only app preferences, pinned Quick Favorites, and numeric-only local counts exclusively within DuoCue.</li>
-      <li><code>NSPrivacyAccessedAPICategoryFileTimestamp</code> — Reason <strong><code>C617.1</code></strong>: Reading file timestamps strictly inside DuoCue's private app container (temporary directory and Application Support) for local temporary capture/export file hygiene, the 5-item recent media LRU cache, and 120px thumbnail cleanup.</li>
+      <li><code>NSPrivacyAccessedAPICategoryUserDefaults</code> — Reason <strong><code>CA92.1</code></strong>: Reading and writing local-only app preferences (including language selection), pinned Quick Favorites, and numeric-only local counts exclusively within DuoCue.</li>
+      <li><code>NSPrivacyAccessedAPICategoryFileTimestamp</code> — Reason <strong><code>C617.1</code></strong>: Declared strictly for container-scoped file hygiene inside DuoCue's private temporary directory and Application Support storage (recent media, drawings, and local thumbnails).</li>
     </ul>
 
     <h2>5. In-App Purchases (Apple App Store)</h2>
